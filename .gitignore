@@ -12,3 +12,5 @@ db.sqlite3
 
 venv/
 desktop.ini
+INTERVIEW_GUIDE.md
+test_doc.txt
